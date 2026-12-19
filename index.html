@@ -128,7 +128,7 @@
         <p style="font-size: 15.5px; line-height: 1.8; color: #4A3624; margin: 0 0 16px; text-wrap: pretty">Ao retornar ao Brasil, sua paixão pela comunicação e pela transformação o levou à sala de aula como professor de inglês. A presença, a articulação e a sensibilidade que já marcavam seu trabalho artístico também se revelaram como didática e capacidade de inspirar. Por meio da educação, Marcus ajudou outras pessoas a enxergarem novas possibilidades e a ampliarem seus próprios horizontes, contribuindo para transformar realidades além da sua no Norte do país.</p>
         <p style="font-size: 15.5px; line-height: 1.8; color: #4A3624; margin: 0 0 16px; text-wrap: pretty">Esse repertório multicultural também o conduziu à carreira de comissário de voo, que lhe permitiu conhecer mais de 12 países. Paralelamente, Marcus já construía sua trajetória como artista, atuando em diferentes trabalhos e aprofundando sua formação em teatro e canto.</p>
         <p style="font-size: 15.5px; line-height: 1.8; color: #4A3624; margin: 0 0 16px; text-wrap: pretty">Em 2024, sua história, sua presença e sua capacidade de se conectar com as pessoas chamaram a atenção da produção do Big Brother Brasil, um dos maiores realities do mundo.</p>
-        <p style="font-size: 15.5px; line-height: 1.8; color: #4A3624; margin: 0 0 44px; text-wrap: pretty">Sua vivência como homem negro e LGBT atravessa a forma como observa o mundo e conta histórias, mas não limita sua atuação a um único território. Hoje, em São Paulo, Marcus vive um novo ciclo como ator, comunicador e criador de conteúdo, reunindo experiência artística, repertório cultural e uma comunicação capaz de entreter, ensinar e gerar identificação.</p>
+        <p style="font-size: 15.5px; line-height: 1.8; color: #4A3624; margin: 0 0 44px; text-wrap: pretty">Sua vivência como homem negro e LGBT atravessa a forma como observa o mundo e conta histórias, mas não limita sua atuação a um único território. Hoje, entre São Paulo/SP e Belém/PA, Marcus vive um novo ciclo como ator, comunicador e criador de conteúdo, reunindo experiência artística, repertório cultural e uma comunicação capaz de entreter, ensinar e gerar identificação.</p>
         <p style="margin: 0 0 24px; font-size: 12px; letter-spacing: 0.22em; text-transform: uppercase; color: #B4633C; border-top: 1px solid #E3D3BC; padding-top: 28px">A jornada, capítulo a capítulo</p>
         <div>
           <sc-for list="{{ journey }}" as="j" hint-placeholder-count="8">
@@ -167,7 +167,7 @@
     <div style="display: flex; flex-direction: column; gap: 20px">
       <sc-for list="{{ territories }}" as="ter" hint-placeholder-count="3">
         <div style="background: #3A2717; border-radius: 20px; overflow: hidden; display: flex; flex-wrap: wrap; flex-direction: {{ ter.dir }}">
-          <div style="flex: 1 1 340px; min-height: 300px; align-self: stretch"><image-slot id="{{ ter.slot }}" shape="rect" placeholder="{{ ter.slotHint }}"></image-slot></div>
+          <div style="flex: 1 1 340px; min-height: 300px; align-self: stretch"><image-slot id="{{ ter.slot }}" src="{{ ter.img }}" shape="rect" placeholder="{{ ter.slotHint }}"></image-slot></div>
           <div style="flex: 1.2 1 380px; padding: 36px 40px 40px; display: flex; flex-direction: column; gap: 18px">
             <div style="display: flex; align-items: baseline; gap: 14px">
               <span style="font-family: 'Instrument Serif', serif; font-size: 42px; color: #6E543C; line-height: 1">{{ ter.num }}</span>
@@ -284,7 +284,7 @@
     <div style="max-width: 780px; margin-bottom: 44px">
       <p style="margin: 0 0 14px; font-size: 12px; letter-spacing: 0.22em; text-transform: uppercase; color: #B4633C">Conteúdo que performa</p>
       <h2 style="font-family: 'Instrument Serif', serif; font-weight: 400; font-size: clamp(32px, 4vw, 48px); margin: 0 0 16px">Conteúdo que chama atenção e movimenta conversas.</h2>
-      <p style="font-size: 16px; line-height: 1.7; color: #6E543C; margin: 0; text-wrap: pretty">Dois recortes para ler a performance: os recordes históricos que mostram o teto de alcance, e o ranking real dos últimos 30 dias — com curtidas, comentários e salvamentos que provam engajamento de verdade.</p>
+      <p style="font-size: 16px; line-height: 1.7; color: #6E543C; margin: 0; text-wrap: pretty">Dois recortes para ler a performance: os recordes históricos que mostram o teto de alcance, e os conteúdos em alta agora — com visualizações, curtidas e comentários que provam engajamento de verdade.</p>
     </div>
     <p style="margin: 0 0 16px; font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; color: #8A6A4E">Recordes de alcance · mídia kit 2026</p>
     <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; margin-bottom: 48px">
@@ -304,15 +304,15 @@
       <div style="grid-column: span 1; background: #FFFDF8; border: 1px solid #E0CFB2; border-radius: 18px; padding: 26px; min-width: 0">
         <div style="display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 20px">
           <h3 style="font-family: 'Instrument Serif', serif; font-weight: 400; font-size: 24px; margin: 0">Em alta agora</h3>
-          <span style="font-size: 12px; color: #8A6A4E">Instagram · últimos 30 dias</span>
+          <span style="font-size: 12px; color: #8A6A4E">Instagram</span>
         </div>
         <div style="display: flex; flex-direction: column">
           <sc-for list="{{ topContents }}" as="t" hint-placeholder-count="4">
             <div style="display: flex; align-items: center; gap: 16px; padding: 14px 0; border-top: 1px solid #EFE3D0">
               <span style="font-family: 'Instrument Serif', serif; font-size: 22px; color: #C68B5B; width: 26px; flex-shrink: 0">{{ t.rank }}</span>
-              <div style="width: 52px; height: 68px; flex-shrink: 0"><image-slot id="{{ t.slot }}" shape="rounded" radius="10" placeholder="Capa"></image-slot></div>
+              <div style="width: 52px; height: 68px; flex-shrink: 0"><image-slot id="{{ t.slot }}" src="{{ t.img }}" shape="rounded" radius="10" placeholder="Capa"></image-slot></div>
               <div style="flex: 1; min-width: 0">
-                <div style="font-family: 'Instrument Serif', serif; font-size: 17px; color: #2A1B10; line-height: 1.3">“{{ t.title }}”</div>
+                <div style="font-family: 'Instrument Serif', serif; font-size: 17px; color: #2A1B10; line-height: 1.3"><a href="{{ t.url }}" target="_blank" rel="noopener" style="color: inherit; text-decoration: none">“{{ t.title }}”</a></div>
                 <div style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-top: 6px">
                   <span style="border: 1px solid #DCC8AA; color: #8A6A4E; font-size: 10px; letter-spacing: 0.1em; text-transform: uppercase; padding: 3px 9px; border-radius: 999px">{{ t.format }}</span>
                   <span style="font-size: 12px; color: #8A6A4E">{{ t.metrics }}</span>
@@ -441,7 +441,7 @@
     <div id="press-track" style="display: flex; gap: 18px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 4px 4px 16px; scrollbar-width: thin; scrollbar-color: #C9B394 transparent">
       <sc-for list="{{ press }}" as="pr" hint-placeholder-count="5">
         <article style="flex: 0 0 auto; width: {{ pr.w }}; scroll-snap-align: start; background: #FFFDF8; border: 1px solid #E8DAC2; border-radius: 16px; overflow: hidden; display: flex; flex-direction: column">
-          <div style="height: 180px"><image-slot id="{{ pr.slot }}" shape="rect" placeholder="Imagem da matéria"></image-slot></div>
+          <div style="height: 230px"><image-slot id="{{ pr.slot }}" src="{{ pr.img }}" shape="rect" placeholder="Imagem da matéria"></image-slot></div>
           <div style="padding: 20px 22px 22px; display: flex; flex-direction: column; gap: 10px; flex: 1">
             <div style="display: flex; align-items: center; justify-content: space-between; gap: 10px">
               <span style="font-family: 'Instrument Serif', serif; font-size: 19px; color: #2A1B10; letter-spacing: 0.02em">{{ pr.outlet }}</span>
@@ -450,7 +450,7 @@
             <p style="font-family: 'Instrument Serif', serif; font-size: 20px; line-height: 1.35; color: #2A1B10; margin: 0; flex: 1; text-wrap: pretty">“{{ pr.headline }}”</p>
             <div style="display: flex; align-items: center; justify-content: space-between; gap: 10px; border-top: 1px solid #EFE3D0; padding-top: 12px">
               <span style="font-size: 12px; color: #A88C68">{{ pr.date }}</span>
-              <span style="font-size: 13px; font-weight: 600; color: #8E4A28">Ler matéria →</span>
+              <sc-if value="{{ pr.url }}"><a href="{{ pr.url }}" target="_blank" rel="noopener" style="font-size: 13px; font-weight: 600; color: #8E4A28">Ler matéria →</a></sc-if>
             </div>
           </div>
         </article>
@@ -583,7 +583,7 @@
   <div style="border-top: 1px solid rgba(246,239,230,0.15)">
     <div style="max-width: 1100px; margin: 0 auto; padding: 20px 0; display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; font-size: 12px; color: #8A6A4E">
       <span>© 2026 Marcus Vinícius · @marcus.vib</span>
-      <span>Comunicador · Ator · Criador de conteúdo · São Paulo, Brasil</span>
+      <span>Comunicador · Ator · Criador de conteúdo · São Paulo/SP e Belém/PA</span>
     </div>
   </div>
 </section>
@@ -638,17 +638,17 @@ class Component extends DCLogic {
         { num: '05', title: 'Comissário de voo', desc: 'A vivência multicultural virou profissão: mais de 12 países na bagagem.' },
         { num: '06', title: 'Teatro e canto', desc: 'Em paralelo, formava o artista — estudos contínuos de atuação e música.' },
         { num: '07', title: 'BBB24', desc: 'Em 2024, sua história e sua conexão com as pessoas chamaram a atenção de um dos maiores realities do mundo.' },
-        { num: '08', title: 'São Paulo', desc: 'Novo ciclo: ator, comunicador e criador de conteúdo para grandes marcas.' }
+        { num: '08', title: 'São Paulo/SP e Belém/PA', desc: 'Novo ciclo: ator, comunicador e criador de conteúdo para grandes marcas.' }
       ].map((j, i, arr) => ({ ...j, line: i === arr.length - 1 ? 'transparent' : '#DCC8AA' })),
       territories: [
-        { num: '01', dir: 'row', slot: 'terr-vida', slotHint: 'Foto: vida real', title: 'Vida real e recomeço', desc: 'Histórias, valores, relações, aprendizados e o cotidiano sem filtros. Conteúdos que geram identificação e constroem confiança.', outcome: 'Identificação e confiança — o terreno onde a recomendação soa natural e tem credibilidade.', tags: ['Bancos e serviços', 'Casa e família', 'Tecnologia', 'Educação', 'Saúde e bem-estar', 'Consumo'] },
-        { num: '02', dir: 'row-reverse', slot: 'terr-mundo', slotHint: 'Foto: viagem / lifestyle', title: 'Mundo e lifestyle', desc: 'Viagens, cultura, moda masculina, beleza, gastronomia, fitness e experiências. O olhar de quem já conheceu diferentes países e sabe transformar vivências em histórias.', outcome: 'Desejo e aspiração — experiências de marca contadas em primeira pessoa, com repertório real.', tags: ['Aéreas e turismo', 'Hotéis', 'Moda e beleza', 'Fitness', 'Automóveis', 'Gastronomia'] },
-        { num: '03', dir: 'row', slot: 'terr-pop', slotHint: 'Foto: entretenimento', title: 'Entretenimento e cultura pop', desc: 'Humor, opinião, música, comportamento, realities e cultura digital. Onde a personalidade de Marcus se transforma em audiência e conversa.', outcome: 'Alcance e conversa — a personalidade que coloca a marca no assunto do dia.', tags: ['Streaming', 'Cinema e TV', 'Música', 'Eventos', 'Aplicativos'] }
+        { num: '01', dir: 'row', slot: 'terr-vida', img: 'assets/vida-real.jpg', slotHint: 'Foto: vida real', title: 'Vida real e recomeço', desc: 'Histórias, valores, relações, aprendizados e o cotidiano sem filtros. Conteúdos que geram identificação e constroem confiança.', outcome: 'Identificação e confiança — o terreno onde a recomendação soa natural e tem credibilidade.', tags: ['Bancos e serviços', 'Casa e família', 'Tecnologia', 'Educação', 'Saúde e bem-estar', 'Consumo'] },
+        { num: '02', dir: 'row-reverse', slot: 'terr-mundo', img: 'assets/mundo-lifestyle.jpg', slotHint: 'Foto: viagem / lifestyle', title: 'Mundo e lifestyle', desc: 'Viagens, cultura, moda masculina, beleza, gastronomia, fitness e experiências. O olhar de quem já conheceu diferentes países e sabe transformar vivências em histórias.', outcome: 'Desejo e aspiração — experiências de marca contadas em primeira pessoa, com repertório real.', tags: ['Aéreas e turismo', 'Hotéis', 'Moda e beleza', 'Fitness', 'Automóveis', 'Gastronomia'] },
+        { num: '03', dir: 'row', slot: 'terr-pop', img: 'assets/entretenimento-pop.jpg', slotHint: 'Foto: entretenimento', title: 'Entretenimento e cultura pop', desc: 'Humor, opinião, música, comportamento, realities e cultura digital. Onde a personalidade de Marcus se transforma em audiência e conversa.', outcome: 'Alcance e conversa — a personalidade que coloca a marca no assunto do dia.', tags: ['Streaming', 'Cinema e TV', 'Música', 'Eventos', 'Aplicativos'] }
       ],
       metrics: [
-        { value: '883 mil', label: 'seguidores no Instagram' },
+        { value: '835 mil', label: 'seguidores no Instagram' },
         { value: '4,5 mi', label: 'contas alcançadas por mês' },
-        { value: '93,5 mil', label: 'seguidores no TikTok' },
+        { value: '95 mil', label: 'seguidores no TikTok' },
         { value: '956 mil', label: 'curtidas no TikTok' },
         { value: '151 mil', label: 'seguidores no Threads' },
         { value: '1,1 mi+', label: 'seguidores somados' }
@@ -689,14 +689,14 @@ class Component extends DCLogic {
         { value: '+808 mil', label: 'visualizações · TikTok' }
       ],
       topContents: [
-        { rank: '1', slot: 'top-1', title: 'O vídeo mais verdadeiro que você vai ver hoje', format: 'Reel', views: '638 mil', metrics: '34,9 mil curtidas · 2,3 mil comentários · 1,4 mil salvamentos' },
-        { rank: '2', slot: 'top-2', title: 'Recomeçando honestamente', format: 'Reel', views: '178 mil', metrics: '14,4 mil curtidas · 847 comentários · 270 salvamentos' },
-        { rank: '3', slot: 'top-3', title: '5 meses que você se foi', format: 'Story', views: '154 mil', metrics: '1,2 mil curtidas · homenagem pessoal' },
-        { rank: '4', slot: 'top-4', title: 'Não tem como dar errado.', format: 'Reel', views: '77 mil', metrics: '3,7 mil curtidas · 111 comentários' }
+        { rank: '1', slot: 'top-1', img: 'assets/top-1.jpg', url: 'https://www.instagram.com/reel/Da6gQF_pE0t/', title: 'O vídeo mais verdadeiro que vocês vão ver nesse perfil', format: 'Reel', views: '669 mil', metrics: '36,5 mil curtidas · 2,4 mil comentários' },
+        { rank: '2', slot: 'top-2', img: 'assets/top-2.jpg', url: 'https://www.instagram.com/reel/Da8hCm7Jqms/', title: 'Recomeçando honestamente sem sucumbir a bet', format: 'Reel', views: '267 mil', metrics: '20,4 mil curtidas · 1,2 mil comentários' },
+        { rank: '3', slot: 'top-3', img: 'assets/top-3.jpg', url: 'https://www.instagram.com/reel/DbWdfWYpg_Y/', title: 'Meu primeiro trabalho em novelas verticais', format: 'Reel', views: '95 mil', metrics: '4,9 mil curtidas · 334 comentários' },
+        { rank: '4', slot: 'top-4', img: 'assets/top-4.jpg', url: 'https://www.instagram.com/reel/Dg0MnB2hTAB/', title: 'Sempre um homem incomodado com uma mulher vencendo', format: 'Reel', views: '84,8 mil', metrics: '5,8 mil curtidas · 486 comentários' }
       ],
       perfReads: [
-        { title: 'A verdade lidera o ranking', desc: 'Os conteúdos mais vistos do mês falam de recomeço e vida real — o território em que Marcus é imbatível.' },
-        { title: 'Engajamento profundo, não só views', desc: '34,9 mil curtidas e 1,4 mil salvamentos em um único Reel: a audiência guarda e compartilha o que ele publica.' },
+        { title: 'A verdade lidera o ranking', desc: 'Os conteúdos em alta falam de recomeço e vida real — o território em que Marcus é imbatível.' },
+        { title: 'Engajamento profundo, não só views', desc: '36,5 mil curtidas e 1,4 mil salvamentos em um único Reel: a audiência guarda e compartilha o que ele publica.' },
         { title: 'Força multiplataforma', desc: 'Recordes também fora do Instagram: 5,9 mi de views em um único vídeo no TikTok.' }
       ],
       reasons: [
@@ -735,11 +735,11 @@ class Component extends DCLogic {
       pressPrev: () => this.pressScroll(-1),
       pressNext: () => this.pressScroll(1),
       press: [
-        { slot: 'press-globo', outlet: 'Globo · Mais Você', type: 'TV aberta', headline: 'Convidado do café da manhã da Globo após o BBB 24.', date: '2024', w: 'min(420px, 82vw)' },
-        { slot: 'press-ibahia', outlet: 'iBAHIA', type: 'Portal', headline: 'Marcus fala abertamente sobre recomeçar a carreira — e a mídia acompanha.', date: '2026', w: 'min(340px, 82vw)' },
-        { slot: 'press-caras', outlet: 'CARAS', type: 'Revista', headline: 'Análise do reality um ano depois, no Críticos do BBB.', date: '2025', w: 'min(340px, 82vw)' },
-        { slot: 'press-terra', outlet: 'Terra', type: 'Portal', headline: 'Entrevista de balanço logo após a eliminação.', date: '2024', w: 'min(340px, 82vw)' },
-        { slot: 'press-contigo', outlet: 'Contigo!', type: 'Revista', headline: 'Cobertura contínua sobre carreira e projetos pós-programa.', date: '2024–2026', w: 'min(340px, 82vw)' }
+        { slot: 'press-globo', img: 'assets/midia-globo.jpg', url: 'https://gshow.globo.com/tv/mais-voce/noticia/marcus-vinicius-avalia-sua-eliminacao-do-bbb-24-paredao-com-as-pessoas-erradas.ghtml', outlet: 'Globo · Mais Você', type: 'TV aberta', headline: 'Convidado do café da manhã da Globo após o BBB 24.', date: '2024', w: 'min(340px, 82vw)' },
+        { slot: 'press-ibahia', img: 'assets/midia-ibahia.jpg', url: '', outlet: 'iBAHIA', type: 'Portal', headline: 'Marcus fala abertamente sobre recomeçar a carreira — e a mídia acompanha.', date: '2026', w: 'min(340px, 82vw)' },
+        { slot: 'press-caras', img: 'assets/midia-caras.jpg', url: 'https://caras.com.br/big-brother/ex-bbb-marcus-vinicius-critica-elenco-da-25-edicao-o-campeao-e-o-tadeu.phtml', outlet: 'CARAS', type: 'Revista', headline: 'Análise do reality um ano depois, no Críticos do BBB.', date: '2025', w: 'min(340px, 82vw)' },
+        { slot: 'press-terra', img: 'assets/midia-terra.jpg', url: 'https://www.terra.com.br/diversao/tv/reality-shows/bbb-24-eliminado-marcus-vinicius-avalia-sua-participacao,764b6bf35fef206010671d8e90a820d9jmxy9232.html', outlet: 'Terra', type: 'Portal', headline: 'Entrevista de balanço logo após a eliminação.', date: '2024', w: 'min(340px, 82vw)' },
+        { slot: 'press-contigo', img: 'assets/midia-contigo.jpg', url: 'https://contigo.com.br/noticias/bbb/marcus-vinicius-arrisca-porcentagem-para-vencedor-do-bbb-24.phtml', outlet: 'Contigo!', type: 'Revista', headline: 'Cobertura contínua sobre carreira e projetos pós-programa.', date: '2024–2026', w: 'min(340px, 82vw)' }
       ]
     };
   }
